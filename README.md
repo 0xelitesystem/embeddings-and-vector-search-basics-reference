@@ -8,15 +8,19 @@ An embedding is a list of numbers (a vector) that represents the meaning of a pi
 
 ## What is inside
 
-- `01-what-an-embedding-is.md` vectors that capture meaning.
-- `02-similarity-and-cosine.md` measuring how close two vectors are.
-- `03-vector-databases.md` storing and searching vectors at scale.
-- `04-chunking-and-retrieval.md` splitting text and fetching the right pieces.
-- `05-when-embeddings-help.md` good fits and poor fits for the technique.
+- [01-what-an-embedding-is.md](01-what-an-embedding-is.md) vectors that capture meaning.
+- [02-similarity-and-cosine.md](02-similarity-and-cosine.md) measuring how close two vectors are.
+- [03-vector-databases.md](03-vector-databases.md) storing and searching vectors at scale.
+- [04-chunking-and-retrieval.md](04-chunking-and-retrieval.md) splitting text and fetching the right pieces.
+- [05-when-embeddings-help.md](05-when-embeddings-help.md) good fits and poor fits for the technique.
 
 ## The stance
 
 This reference treats embeddings as a practical tool for meaning-based matching, not magic and not a default for every search problem. Understanding what the vectors represent and how similarity is computed lets you build retrieval that actually works and avoid using it where a simpler approach is better. The goal is sound judgment about when and how to apply it.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
